@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="formvalidation.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+</head>
+
+<body class="body">
+  <!-- nav bar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-info">
+    <a class="navbar-brand bg-success rounded-circle" href="#">SUNSET pvt. ltd.</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-item nav-link active" href="#">Home </a>
+        <a class="nav-item nav-link" href="#">Contact us</a>
+        <a class="nav-item nav-link" href="#">About</a>
+
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- details to fill the form -->
+  <div class="bgimage">
+    <main class="validation-form">
+      <form action="form/" class="form" id="signupForm" method="post" novalidate>
+        <div class="rounded-circle profile d-flex justify-content-center align-items-center">
+        </div>
+        <label for="name" class="name">Name </label>
+        <input id="name" name="name" type="text" class="input" required aria-describedby="nameError">
+        <small class="error-text" id="nameError" aria-live="polite"></small>
+        <br>
+        <label for="email" class="email">Email </label>
+        <input id="email" name="email" type="email" class="input" required aria-describedby="emailError">
+        <small class="error-text" id="emailError" aria-live="polite"></small>
+        <br>
+        <label for="password" class="password">Password </label>
+        <input id="password" name="password" type="password" class="input" required aria-describedby="passwordError">
+        <small class="error-text" id="passwordError" aria-live="polite"></small>
+        <div class="pwd-strength" aria-hidden="true">
+          <div class="strength-bar">
+            <div id="strengthFill" class="strength-fill"></div>
+          </div>
+          <small id="strengthText" class="small text-muted"></small>
+        </div>
+        <br>
+        <label for="password2" class="password"> Re-enter Password </label>
+        <input id="password2" name="password2" type="password" class="input" required aria-describedby="password2Error">
+        <small class="error-text" id="password2Error" aria-live="polite"></small>
+        <br>
+        <label for="contact" class="contact"> Contact </label>
+        <input id="contact" name="contact" type="tel" class="input" required aria-describedby="contactError">
+        <small class="error-text" id="contactError" aria-live="polite"></small>
+        <br>
+
+
+
+        <!-- buttons -->
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" value="" id="remember" name="remember">
+          <label class="form-check-label" for="remember"> Rember me </label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" value="" id="terms" name="terms" required
+            aria-describedby="termsError">
+          <label class="form-check-label" for="terms"> I agree to <a href="#">terms</a> and <a href="#">conditions</a>
+          </label>
+          <small class="error-text" id="termsError" aria-live="polite"></small>
+        </div>
+        <br>
+        <div class="buttons">
+          <button class="btn btn-primary" type="submit">Submit</button>
+          <button class="btn btn-secondary" type="reset">Reset</button>
+        </div>
+      </form>
+    </main>
+
+
+    <!-- footer -->
+    <footer class="bg-body-tertiary text-center text-lg-start">
+      <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+        © 2020 Copyright:
+        <a class="text-body text-decoration-none " href="https://mdbootstrap.com/">Sunset.in</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="formvalidation.js"></script>
+</body>
+
+</html>
